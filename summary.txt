@@ -1,0 +1,5 @@
+Final Test Error
+
+BBB: 2.660%
+Dropout: 1.800%
+Vanilla: 1.860%
